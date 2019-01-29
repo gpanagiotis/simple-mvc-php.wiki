@@ -9,10 +9,13 @@ It is very simple, not only to use but to understand the code and the principles
 - include a basic logging system
 - automate Routing / URL system based on file and folder structure
 
-In the future will be included:
+The framework now includes:
 
 - ORM (object relation mapping) 
 - Validators
+
+Pending :
+testing and upload an example of using the mvc
 
 
 
